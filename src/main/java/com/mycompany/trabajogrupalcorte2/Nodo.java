@@ -5,10 +5,15 @@
 package com.mycompany.trabajogrupalcorte2;
 
 /**
- *
- * @author julan
+ * Clase que representa un Nodo de una estructura de datos lineal (Pila).
+ * Cada nodo almacena un valor entero y una referencia al siguiente elemento.
+ * 
+ * @author Julian
+ * @version 1.0
  */
 public class Nodo {
+    /** Dato entero almacenado en el nodo */
     public int dato;
+    /** Referencia al siguiente nodo en la estructura */
     public Nodo siguiente;
 }
